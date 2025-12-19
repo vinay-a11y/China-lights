@@ -1,0 +1,144 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Lumina ERP - The Midnight Control Room",
+      "archetype": "Cyber-Industrial",
+      "vibe": "Precision, Clarity, High-Contrast, Professional",
+      "principles": [
+        "Density is King: ERP users need data, not whitespace. Use compact tables.",
+        "Color is Status: Use color ONLY to indicate state (Stock Low, Sold, Imported).",
+        "Tactile Feedback: Buttons and inputs should feel 'clickable' via subtle borders and hover states.",
+        "Dark Mode First: Designed natively for low-light warehouse environments."
+      ]
+    },
+    "typography": {
+      "strategy": "The Soft Utility",
+      "fonts": {
+        "heading": {
+          "family": "Manrope",
+          "weights": ["600", "700"],
+          "usage": "Page titles, Widget headers, Modal titles"
+        },
+        "body": {
+          "family": "IBM Plex Sans",
+          "weights": ["400", "500"],
+          "usage": "General text, Form labels, Table data"
+        },
+        "mono": {
+          "family": "JetBrains Mono",
+          "weights": ["400"],
+          "usage": "SKUs, Batch Numbers, IDs, Prices"
+        }
+      },
+      "rules": [
+        "Headings must use tight tracking (-0.02em).",
+        "Table data must be legible: text-sm (14px) or text-xs (12px) for dense rows.",
+        "Use tabular-nums class for all numerical data to align columns perfectly."
+      ]
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#09090b",
+          "card": "#121214",
+          "sidebar": "#0c0c0e"
+        },
+        "primary": {
+          "default": "#3b82f6",
+          "hover": "#2563eb",
+          "foreground": "#ffffff"
+        },
+        "status": {
+          "success": "#10b981",
+          "warning": "#f59e0b",
+          "error": "#ef4444",
+          "info": "#0ea5e9"
+        },
+        "border": {
+          "default": "#27272a",
+          "active": "#3f3f46"
+        }
+      },
+      "usage": {
+        "gradients": "FORBIDDEN. Use flat, solid colors for maximum readability.",
+        "text": {
+          "primary": "#f4f4f5",
+          "secondary": "#a1a1aa",
+          "muted": "#52525b"
+        }
+      }
+    },
+    "layout": {
+      "grid_system": {
+        "dashboard": "Bento Grid Mode B (Control Room)",
+        "columns": "grid-cols-1 md:grid-cols-4 lg:grid-cols-12",
+        "gap": "gap-4"
+      },
+      "spacing": {
+        "container_padding": "p-6 md:p-8",
+        "component_gap": "gap-4",
+        "table_density": "compact"
+      },
+      "surfaces": {
+        "cards": "Flat background (#121214) with 1px border (#27272a). No shadow.",
+        "modals": "Glassmorphism: bg-black/80 backdrop-blur-xl border border-white/10",
+        "sidebar": "Fixed left, border-r border-border, full height."
+      }
+    },
+    "components": {
+      "buttons": {
+        "style": "Sharp corners (rounded-md), high contrast.",
+        "variants": {
+          "primary": "bg-primary text-white hover:bg-primary/90",
+          "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+          "ghost": "hover:bg-accent hover:text-accent-foreground"
+        }
+      },
+      "tables": {
+        "style": "Grid Borders style. Visible separators.",
+        "header": "bg-muted/50 text-muted-foreground uppercase text-xs tracking-wider font-medium",
+        "row": "hover:bg-muted/50 transition-colors border-b border-border"
+      },
+      "inputs": {
+        "style": "bg-background border-input ring-offset-background focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+      },
+      "charts": {
+        "library": "Recharts (via Shadcn Charts)",
+        "style": "Minimalist. Hide grid lines if possible. Use tooltips for data."
+      }
+    },
+    "visual_assets": {
+      "images": [
+        {
+          "category": "auth_background",
+          "url": "https://images.unsplash.com/photo-1588925511374-5fb0ad0b3237?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsZWQlMjBsaWdodGluZyUyMHdhcmVob3VzZSUyMGludGVyaW9yJTIwZGFya3xlbnwwfHx8fDE3NjYxNjg5MzV8MA&ixlib=rb-4.1.0&q=85",
+          "description": "Dark tunnel with LED lights - Use for Login Page Background with overlay"
+        },
+        {
+          "category": "dashboard_widget_bg",
+          "url": "https://images.unsplash.com/photo-1764347295963-4fc3602ae0dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMG5lb24lMjBsaWdodCUyMGxpbmVzJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY2MTY4OTM2fDA&ixlib=rb-4.1.0&q=85",
+          "description": "Abstract purple streaks - Use as subtle background for 'Total Sales' card"
+        },
+        {
+          "category": "inventory_widget_bg",
+          "url": "https://images.unsplash.com/photo-1762019271351-96cd8ca6c24a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMG5lb24lMjBsaWdodCUyMGxpbmVzJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY2MTY4OTM2fDA&ixlib=rb-4.1.0&q=85",
+          "description": "Abstract neon lines - Use as subtle background for 'Inventory Status' card"
+        }
+      ],
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px (thin and precise)"
+      }
+    },
+    "universal_guidelines": [
+      "DO NOT use gradients for backgrounds. Use solid dark colors.",
+      "DO NOT center text in tables. Left align text, right align numbers.",
+      "Ensure all interactive elements have a hover state.",
+      "Use 'sonner' for all toast notifications.",
+      "All inputs and buttons must have data-testid attributes.",
+      "Use 'Manrope' font for all headings.",
+      "Use 'JetBrains Mono' for all SKUs and Prices."
+    ],
+    "instructions_to_main_agent": "You are building a professional ERP. Prioritize data density and clarity. Use the provided image URLs for the login page and specific dashboard widgets to give it a 'premium' feel, but keep the rest of the UI clean and table-heavy. Implement the 'Grid Borders' style for all data tables."
+  }
+}
